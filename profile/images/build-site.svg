@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 240" width="800" height="240" role="img" aria-label="搭建网站四步，每一步该看到什么" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect width="800" height="240" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">搭建网站四步，每一步该看到什么</text>
+<rect x="24" y="62" width="173" height="156" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<circle cx="49" cy="87" r="13" fill="#0969da"/>
+<text x="49" y="92.5" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="70" y="93" font-size="16" font-weight="700" fill="#1f2328">装上并启动</text>
+<text x="36" y="130" font-size="14" fill="#1f2328">dnf 装 nginx</text>
+<text x="36" y="154" font-size="14" fill="#1f2328">设成开机自启</text>
+<line x1="36" y1="176" x2="185" y2="176" stroke="#d1d9e0"/>
+<text x="36" y="201" font-size="14" font-weight="700" fill="#1a7f37">看到 active</text>
+<path d="M200 140.0 H210" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<path d="M215 140.0 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="217" y="62" width="173" height="156" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<circle cx="242" cy="87" r="13" fill="#0969da"/>
+<text x="242" y="92.5" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="263" y="93" font-size="16" font-weight="700" fill="#1f2328">放页面写配置</text>
+<text x="229" y="130" font-size="14" fill="#1f2328">一个页面文件</text>
+<text x="229" y="154" font-size="14" fill="#1f2328">一个站点配置</text>
+<line x1="229" y1="176" x2="378" y2="176" stroke="#d1d9e0"/>
+<text x="229" y="201" font-size="14" font-weight="700" fill="#1a7f37">看到 successful</text>
+<path d="M393 140.0 H403" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<path d="M408 140.0 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="410" y="62" width="173" height="156" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<circle cx="435" cy="87" r="13" fill="#0969da"/>
+<text x="435" y="92.5" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="456" y="93" font-size="16" font-weight="700" fill="#1f2328">本机测试</text>
+<text x="422" y="130" font-size="14" fill="#1f2328">用 curl 请求</text>
+<text x="422" y="154" font-size="14" fill="#1f2328">127.0.0.1</text>
+<line x1="422" y1="176" x2="571" y2="176" stroke="#d1d9e0"/>
+<text x="422" y="201" font-size="14" font-weight="700" fill="#1a7f37">看到 200 OK</text>
+<path d="M586 140.0 H596" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<path d="M601 140.0 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="603" y="62" width="173" height="156" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<circle cx="628" cy="87" r="13" fill="#0969da"/>
+<text x="628" y="92.5" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="649" y="93" font-size="16" font-weight="700" fill="#1f2328">放行端口</text>
+<text x="615" y="130" font-size="14" fill="#1f2328">装了防火墙的</text>
+<text x="615" y="154" font-size="14" fill="#1f2328">放行 http、https</text>
+<line x1="615" y1="176" x2="764" y2="176" stroke="#d1d9e0"/>
+<text x="615" y="201" font-size="14" font-weight="700" fill="#1a7f37">列表里有 http</text>
+</svg>

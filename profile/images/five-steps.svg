@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 190" width="800" height="190" role="img" aria-label="搬瓦工新手五步" font-family="-apple-system, BlinkMacSystemFont, &quot;PingFang SC&quot;, &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, sans-serif">
+<rect width="800" height="190" fill="#ffffff"/>
+<text x="24" y="38" font-size="20" font-weight="700" fill="#1f2328">搬瓦工新手五步</text>
+<rect x="24" y="62" width="136" height="106" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<circle cx="49" cy="87" r="13" fill="#0969da"/>
+<text x="49" y="92.5" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">1</text>
+<text x="70" y="93" font-size="16" font-weight="700" fill="#1f2328">选套餐付款</text>
+<text x="36" y="130" font-size="14" fill="#1f2328">支付宝能付</text>
+<text x="36" y="154" font-size="14" fill="#1f2328">练手选 40G 档</text>
+<path d="M163 115.0 H171" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<path d="M176 115.0 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="178" y="62" width="136" height="106" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<circle cx="203" cy="87" r="13" fill="#0969da"/>
+<text x="203" y="92.5" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">2</text>
+<text x="224" y="93" font-size="16" font-weight="700" fill="#1f2328">打开面板</text>
+<text x="190" y="130" font-size="14" fill="#1f2328">KiwiVM 里有</text>
+<text x="190" y="154" font-size="14" fill="#1f2328">IP、端口、密码</text>
+<path d="M317 115.0 H325" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<path d="M330 115.0 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="332" y="62" width="136" height="106" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<circle cx="357" cy="87" r="13" fill="#0969da"/>
+<text x="357" y="92.5" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">3</text>
+<text x="378" y="93" font-size="16" font-weight="700" fill="#1f2328">SSH 登录</text>
+<text x="344" y="130" font-size="14" fill="#1f2328">电脑自带终端</text>
+<text x="344" y="154" font-size="14" fill="#1f2328">不用装软件</text>
+<path d="M471 115.0 H479" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<path d="M484 115.0 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="486" y="62" width="136" height="106" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<circle cx="511" cy="87" r="13" fill="#0969da"/>
+<text x="511" y="92.5" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">4</text>
+<text x="532" y="93" font-size="16" font-weight="700" fill="#1f2328">跑体检</text>
+<text x="498" y="130" font-size="14" fill="#1f2328">看系统、内存</text>
+<text x="498" y="154" font-size="14" fill="#1f2328">防火墙的现状</text>
+<path d="M625 115.0 H633" stroke="#59636e" stroke-width="1.5" fill="none"/>
+<path d="M638 115.0 l-7 -5 v10 z" fill="#59636e"/>
+<rect x="640" y="62" width="136" height="106" rx="8" fill="#f6f8fa" stroke="#d1d9e0"/>
+<circle cx="665" cy="87" r="13" fill="#0969da"/>
+<text x="665" y="92.5" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">5</text>
+<text x="686" y="93" font-size="16" font-weight="700" fill="#1f2328">装 nginx</text>
+<text x="652" y="130" font-size="14" fill="#1f2328">三条命令</text>
+<text x="652" y="154" font-size="14" fill="#1f2328">网站能打开</text>
+</svg>

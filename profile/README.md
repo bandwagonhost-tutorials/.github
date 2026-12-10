@@ -6,7 +6,7 @@
 
 搬瓦工怎么用：买的是一台在国外机房的 Linux 服务器，用 SSH 远程登录上去敲命令。从付款到网站能打开，就是下面五步，每一步对应下面一个小节。
 
-<img src="images/five-steps.png" alt="搬瓦工新手五步：选套餐付款，打开 KiwiVM 面板，SSH 登录，跑体检，装 nginx 建站" width="100%">
+<img src="images/five-steps.svg" alt="搬瓦工新手五步：选套餐付款，打开 KiwiVM 面板，SSH 登录，跑体检，装 nginx 建站" width="100%">
 
 *图：新手五步。*
 
@@ -164,7 +164,7 @@ firewall-cmd --list-services
 cockpit dhcpv6-client http https ssh
 ```
 
-<img src="images/build-site.png" alt="搭建网站四步：装 nginx，放页面写配置，本机测试返回 200，防火墙放行 http" width="100%">
+<img src="images/build-site.svg" alt="搭建网站四步：装 nginx，放页面写配置，本机测试返回 200，防火墙放行 http" width="100%">
 
 *图：搭建网站的四步和每一步该看到的结果。*
 
