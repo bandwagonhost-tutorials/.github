@@ -1,6 +1,6 @@
 # 搬瓦工教程：搬瓦工怎么用？从购买、SSH登录到搭建网站，新手照着做
 
-这份搬瓦工教程按新手实际要做的顺序写，一共五步：选套餐付款（支付宝能付）、在 KiwiVM 面板拿到 IP、端口和 root 密码、SSH 登录、跑一遍体检、装 nginx 把网站放上去。命令都在测试机上跑过，贴的是真实输出，从登录到网站能打开大约 10 分钟。还没买的，练手用 [40G KVM PROMO](https://www.bwg-cn88.com/24.html?f=gh-tut)（$52.99/半年）就够。
+**这份搬瓦工教程按新手实际要做的顺序写，五步做完，从登录到网站能打开大约 10 分钟。** 五步是：选套餐付款（支付宝能付）、在 KiwiVM 面板拿到 IP、端口和 root 密码、SSH 登录、跑一遍体检、装 nginx 把网站放上去。命令都在测试机上跑过，贴的是真实输出。还没买的，价格优先选 [40G KVM PROMO](https://www.bwg-cn88.com/24.html?f=gh-tut)（$52.99/半年），练手够用。
 
 **目录**：[**第一步：选套餐、付款**](#第一步选套餐付款) · [第二步：打开面板](#第二步打开-kiwivm-面板) · [第三步：SSH 登录](#第三步ssh-登录) · [第四步：跑体检](#第四步跑一遍体检搬瓦工使用教程配的脚本) · [第五步：搭建网站](#第五步搬瓦工搭建网站三条命令装好-nginx) · [接下来学什么](#接下来学什么) · [常见问题](#常见问题)
 
@@ -12,20 +12,21 @@
 
 ## 第一步：选套餐、付款
 
-按用途选，三款里挑一款：
+> [!TIP]
+> **拿不准就选线路优先的 40G CN2 GIA-E：CN2 GIA 线路，晚高峰也稳，多个机房能免费换。** 价格优先选 40G KVM PROMO（年付 $99.99）；配置优先选 80G KVM PROMO（4 GB 内存，月付 $19.99）。
 
 <!-- 推荐套餐三张卡：由 businesses/bwg/github/cards.py 生成，改内容改 cards.json -->
 <table>
 <thead>
-<tr><th width="400" align="center">只是练手、学 Linux</th><th width="400" align="center">建站给大陆访客看 · 推荐</th><th width="400" align="center">想按月付，先用一个月</th></tr>
+<tr><th width="400" align="center">价格优先</th><th width="400" align="center">⭐ 线路优先 · 推荐</th><th width="400" align="center">配置优先</th></tr>
 </thead>
 <tbody>
 <tr><td align="center">40G KVM PROMO</td><td align="center"><b>40G CN2 GIA-E</b></td><td align="center">80G KVM PROMO</td></tr>
 <tr><td align="center">$52.99&nbsp;/&nbsp;半年</td><td align="center"><b>$89.99&nbsp;/&nbsp;季</b></td><td align="center">$19.99&nbsp;/&nbsp;月</td></tr>
-<tr><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center">4 GB 内存 · 80 GB 硬盘</td></tr>
-<tr><td align="center">普通线路</td><td align="center">CN2 GIA 线路，晚上也稳</td><td align="center">普通线路</td></tr>
-<tr><td align="center">折合每月不到 9 美元</td><td align="center">多个机房可免费换</td><td align="center">不想用了不续就行</td></tr>
-<tr><td align="center"><a href="https://www.bwg-cn88.com/24.html?f=gh-tut">查看购买页</a></td><td align="center"><a href="https://www.bwg-cn88.com/9.html?f=gh-tut">查看购买页</a></td><td align="center"><a href="https://www.bwg-cn88.com/25.html?f=gh-tut">查看购买页</a></td></tr>
+<tr><td align="center">2 GB 内存 · 40 GB 硬盘</td><td align="center"><b>2 GB 内存 · 40 GB 硬盘</b></td><td align="center">4 GB 内存 · 80 GB 硬盘</td></tr>
+<tr><td align="center">普通线路 · 2 TB/月</td><td align="center"><b>CN2 GIA 线路 · 2000 GB/月</b></td><td align="center">普通线路 · 3 TB/月</td></tr>
+<tr><td align="center">年付 $99.99，月均 8.3 美元</td><td align="center"><b>晚高峰也稳，可免费换机房</b></td><td align="center">月付 $19.99，不续即停</td></tr>
+<tr><td align="center"><a href="https://www.bwg-cn88.com/24.html?f=gh-tut">查看购买页</a></td><td align="center"><b><a href="https://www.bwg-cn88.com/9.html?f=gh-tut">👉 查看购买页</a></b></td><td align="center"><a href="https://www.bwg-cn88.com/25.html?f=gh-tut">查看购买页</a></td></tr>
 </tbody>
 </table>
 
@@ -39,7 +40,7 @@
 
 ## 第二步：打开 KiwiVM 面板
 
-付款后进客户区的 Services，点服务器右侧的齿轮，再点 Open KiwiVM。KiwiVM 是每台服务器自带的管理网页，登录要用的三样东西都在这里：
+**登录要用的 IP、SSH 端口和 root 密码，都在 KiwiVM 面板里。** 付款后进客户区的 Services，点服务器右侧的齿轮，再点 Open KiwiVM。KiwiVM 是每台服务器自带的管理网页：
 
 <table>
 <thead>
@@ -57,7 +58,7 @@
 
 ## 第三步：SSH 登录
 
-Windows 10/11 打开 PowerShell，macOS 打开“终端”，输入下面这行，把 IP 和端口换成你的：
+**Windows 10/11 和 macOS 都自带 SSH，一行命令就能登录。** Windows 打开 PowerShell，macOS 打开“终端”，输入下面这行，把 IP 和端口换成你的：
 
 ```bash
 ssh root@你的IP -p 端口
@@ -67,7 +68,7 @@ ssh root@你的IP -p 端口
 
 ## 第四步：跑一遍体检（搬瓦工使用教程配的脚本）
 
-这份搬瓦工使用教程配了一个体检脚本，放在这个组织的仓库里：
+**登录后先跑一遍体检脚本，一次看清系统现状和下一步该做什么。** 这份搬瓦工使用教程配的脚本放在这个组织的仓库里：
 
 **[bandwagonhost-first-steps](https://github.com/bandwagonhost-tutorials/bandwagonhost-first-steps)**：登录以后跑一遍，看清系统、内存、硬盘、BBR 加速、时区、防火墙和网站服务的现状，并告诉你下一步做什么。只读，不改任何设置。
 
@@ -105,7 +106,7 @@ BBR 已经开了，不用再装。
 
 ## 第五步：搬瓦工搭建网站，三条命令装好 nginx
 
-搬瓦工搭建网站最省事的办法是装 nginx。下面的命令和输出都来自测试机，系统是 AlmaLinux 9；Debian、Ubuntu 把 `dnf` 换成 `apt`。
+**搬瓦工搭建网站最省事的办法是装 nginx，三条命令就能装好。**下面的命令和输出都来自测试机，系统是 AlmaLinux 9；Debian、Ubuntu 把 `dnf` 换成 `apt`。
 
 **装上并启动：**
 
@@ -172,6 +173,8 @@ cockpit dhcpv6-client http https ssh
 
 ## 接下来学什么
 
+**网站跑起来以后，先把登录改安全、把快照备份做上，再按需要装宝塔或 Docker。**
+
 <table>
 <thead>
 <tr><th width="284" align="left">想做的事</th><th width="750" align="left">要用到的</th></tr>
@@ -191,22 +194,22 @@ cockpit dhcpv6-client http https ssh
 
 ### 新手买搬瓦工哪个套餐？
 
-只是练手，40G KVM PROMO 就够，2 GB 内存能装 nginx、Docker 和宝塔面板。要建站给大陆访客看，选 40G CN2 GIA-E，晚上更稳。更大的配置见[第一步里的全部在售方案](#第一步选套餐付款)。
+**价格优先选 40G KVM PROMO，线路优先选 40G CN2 GIA-E。** 练手用 40G KVM PROMO 就够，2 GB 内存能装 nginx、Docker 和宝塔面板；访客在大陆、晚上用得多，选 CN2 GIA-E 更稳。更大的配置见[第一步里的全部在售方案](#第一步选套餐付款)。
 
 ### 搬瓦工教程里的命令在 Ubuntu 上能用吗？
 
-能，把 `dnf` 换成 `apt` 就行。Ubuntu 的防火墙是 ufw，放行网站端口用 `ufw allow 80,443/tcp`。想换系统，在 KiwiVM 左侧的 Install new OS 里选，几分钟装好，原来的数据会清空。
+**能，把 `dnf` 换成 `apt` 就行。**Ubuntu 的防火墙是 ufw，放行网站端口用 `ufw allow 80,443/tcp`。想换系统，在 KiwiVM 左侧的 Install new OS 里选，几分钟装好，原来的数据会清空。
 
 ### 忘了 root 密码怎么办？
 
-在 KiwiVM 左侧点 Root password reset，重新生成一个，旧密码立即失效。
+**在 KiwiVM 里重新生成一个。** 左侧点 Root password reset，旧密码立即失效。
 
 ### 网站打不开先查什么？
 
-按顺序查三样：`systemctl is-active nginx` 是不是 active；装了防火墙的，`firewall-cmd --list-services` 里有没有 http；域名的 A 记录是不是指向了服务器 IP。在服务器上 `curl -i http://127.0.0.1/` 能返回 200，说明 nginx 没问题，问题在防火墙或域名解析。
+**按顺序查三样：nginx 在不在跑、防火墙放没放行、域名指没指对。** 具体是：`systemctl is-active nginx` 是不是 active；装了防火墙的，`firewall-cmd --list-services` 里有没有 http；域名的 A 记录是不是指向了服务器 IP。在服务器上 `curl -i http://127.0.0.1/` 能返回 200，说明 nginx 没问题，问题在防火墙或域名解析。
 
 ### 买了不会用，能退款吗？
 
-新订单 30 天内可以申请退款，要同时满足官方服务条款里的几个条件。退款会取消账户下的全部服务，账户里还有别的服务器在用就先想清楚。
+**新订单 30 天内可以申请退款，要同时满足官方服务条款里的几个条件。**退款会取消账户下的全部服务，账户里还有别的服务器在用就先想清楚。
 
 [回到第一步：选套餐](#第一步选套餐付款)
